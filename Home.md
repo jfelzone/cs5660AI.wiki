@@ -55,6 +55,9 @@ We can observe from this image that typically as an account gains traction the i
 About 70% of the accounts that I pulled data for had the following format with a negative slope on the regression line.
 However there were a few with the following format as well:
 ![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/plotOverTimePos.png "positive regression")
+
+As we can observe, there is very little correlation amongst the images as well as a positive regression line. This would lead us to assume that there will be inherant errer within our results as we do not have images that seem to follow and overly distinct pattern. Thus, initally I hypothesized that our margin of error could be quite large on images that do not follow a consisten like count over time.
+
 ### The Meat of It: Algorithm Time:
 
 The first neural network library that I used was a python Neural Network library called PyBrain. The usage for this library can be seen in the following file **neuralNetwork.py**
@@ -95,4 +98,22 @@ I needed to find something better.
 
 ###The Sci-Kit Learn Stack:
 
-At this point in my project I decided I would try to use Sci-Kit learn to test the speed performance in comparison to PyBrain
+At this point in my project I decided I would try to use Sci-Kit learn to test the speed performance in comparison to PyBrain. PyBrain was advertised to be extremely fast and scalable, thus I assumed it would be one of the better libraries, and Sci-Kit learn says on its documentation page that it is not industry speed standard. However, after reading that Sci-Kit learn is built on top of numpy and scipy I figured there was potential for not only a higher performance in speed, but also an increased performance in accuracy. 
+
+Thus, I created the following first test file using Sci-Kit Learn: **sciKitNeuralNetwork.py**
+I needed to import the following lines of code to run the algorithm:
+```python
+from sklearn.neural_network import MLPClassifier
+import time
+import cv2
+import random
+```
+
+In order to call the Neural Network classifier (MLP; Multi-Layered Perceptron) I ran the following code on lines 78 and 79:
+
+```python
+clf = MLPClassifier(activation='logistic', solver='lbfgs', alpha=0.001, hidden_layer_sizes=(35, 20), random_state=1, max_iter=1000)
+	clf.fit(X, y)
+```
+
+I loaded the images the same way as I did using PyBrain and found a drastic speed boost using Sci-Kit learn. I could load 4 times as many images in a sixth of the time.
