@@ -8,3 +8,10 @@ is there an underlying model beneath the pixels of every Instagram account that 
 
 ###The Objective:
 to create an intelligent system that can look at a new user's picture and predict the number of likes it would receive.
+
+### The Approach:
+
+My initial approach for this project was to use Artificial Neural Networks to analyze images and see if an underlying model existed on the appearance of an image within a user account to successfully determine the success that a given image would have.
+
+Neural Network
+![alt text](https://github.com/jfelzone/images/neural_network.png "Logo Title Text 1")
