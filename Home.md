@@ -41,6 +41,16 @@ A video of the file **gatherInsta.py** in action can be seen below: (this shows 
 ### Pre-Processing Observations, Account Behavor Analysis:
 
 Now, with the data in my hand, I was ready to jump into the algorithm and prediciton analysis of the data. However, before doing this, I did an inital analysis on the behavior of various accounts over time. This is shown in the **accountPlotsOverTime.py** file.
+within this file I used the following libraries:
+```python
+import matplotlib.pyplot as plt
+import numpy as np
+import time
+```
+Using matplot lib I was able to generate several scatter plot graphs as well as numpy to calculate the behavor of an account over time. What was observed is that typically speaking an account that has gained traction will have the following scatter plot representation:
+
+![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/plotOverTimeNeg.png "negative regression")
+
 
 ### The Meat of It: Algorithm Time:
 
