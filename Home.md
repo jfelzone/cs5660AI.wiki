@@ -13,5 +13,16 @@ to create an intelligent system that can look at a new user's picture and predic
 
 My initial approach for this project was to use Artificial Neural Networks to analyze images and see if an underlying model existed on the appearance of an image within a user account to successfully determine the success that a given image would have.
 
-Neural Network
+Neural Network Structure:
 ![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/neural_net.jpeg "Neural Network")
+
+The first thing needed was to gather the data. To gather the data I implemented two main libraries and techniques. I used pyautogui and pytesseract to gather my images from Instagram.
+
+```python
+import pyautogui
+import time
+import pytesseract
+from PIL import Image
+```
+
+The first neural network library that I used was a python Neural Network library called PyBrain. The usage for this library can be seen in the 
