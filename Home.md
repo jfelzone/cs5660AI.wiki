@@ -63,9 +63,6 @@ for i in range(0,21):
 			ds.addSample(loadImage(imgdirectory+'img_'+str(i)+'.png'), (imgHash['img_'+str(i)+'.png'],))
 		except:
 			print "Image does not exist, cannot be added to training data"
-		
-	
-
 
 	trainer = BackpropTrainer(net, ds)
 	error = 10
@@ -75,3 +72,6 @@ for i in range(0,21):
 		iteration += 1
 		print "Iteration: {0} Error {1}".format(iteration, error)
 ```
+
+This library was moderately successful when tested. I had an average margin of error of 30.3% prediction. This metric was derived from scientific error based on the comparison of the actual result and the experimental result and then calculating the error between them. This was a fairly small margin however I was only able to train 20 images in 6.7 hours.
+I needed to find something better.
