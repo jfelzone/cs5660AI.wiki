@@ -14,4 +14,4 @@ to create an intelligent system that can look at a new user's picture and predic
 My initial approach for this project was to use Artificial Neural Networks to analyze images and see if an underlying model existed on the appearance of an image within a user account to successfully determine the success that a given image would have.
 
 Neural Network
-![alt text](https://github.com/jfelzone/cs5660_AI/images/neural_net.JPEG "Neural Network")
+![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/neural_net.jpeg "Neural Network")
