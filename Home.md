@@ -38,5 +38,40 @@ A video of the file **gatherInsta.py** in action can be seen below: (this shows 
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/hiEfYRPM93M/0.jpg)](http://www.youtube.com/watch?v=hiEfYRPM93M)
 
+### The Meat of It: Algorithm Time:
 
-The first neural network library that I used was a python Neural Network library called PyBrain. The usage for this library can be seen in the 
+The first neural network library that I used was a python Neural Network library called PyBrain. The usage for this library can be seen in the following file **neuralNetwork.py**
+To import pybrain the following import statements were use:
+
+```python
+import pyautogui
+from pybrain.datasets.supervised import SupervisedDataSet 
+from pybrain.tools.shortcuts import buildNetwork
+from pybrain.supervised.trainers import BackpropTrainer
+import cv2
+import time
+import math
+```
+
+These imports allowed me to build a neural network within pybrain. I used cv2 to read in images and then convert them into one dimensional arrays of RGB pixel values.
+
+We can see the code in the file starting on line 73 which added samples to the neural network based on the loadImage function that generated the list/array of pixel values:
+
+```python
+for i in range(0,21):
+		try:
+			ds.addSample(loadImage(imgdirectory+'img_'+str(i)+'.png'), (imgHash['img_'+str(i)+'.png'],))
+		except:
+			print "Image does not exist, cannot be added to training data"
+		
+	
+
+
+	trainer = BackpropTrainer(net, ds)
+	error = 10
+	iteration = 0
+	while error > 0.001:
+		error = trainer.train()
+		iteration += 1
+		print "Iteration: {0} Error {1}".format(iteration, error)
+```
