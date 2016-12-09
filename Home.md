@@ -38,6 +38,10 @@ A video of the file **gatherInsta.py** in action can be seen below: (this shows 
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/hiEfYRPM93M/0.jpg)](http://www.youtube.com/watch?v=hiEfYRPM93M)
 
+### Pre-Processing Observations, Account Behavor Analysis:
+
+Now, with the data in my hand, I was ready to jump into the algorithm and prediciton analysis of the data. However, before doing this, I did an inital analysis on the behavior of various accounts over time. This is shown in the **accountPlotsOverTime.py** file.
+
 ### The Meat of It: Algorithm Time:
 
 The first neural network library that I used was a python Neural Network library called PyBrain. The usage for this library can be seen in the following file **neuralNetwork.py**
@@ -75,3 +79,7 @@ for i in range(0,21):
 
 This library was moderately successful when tested. I had an average margin of error of 30.3% prediction. This metric was derived from scientific error based on the comparison of the actual result and the experimental result and then calculating the error between them. This was a fairly small margin however I was only able to train 20 images in 6.7 hours.
 I needed to find something better.
+
+###The Sci-Kit Learn Stack:
+
+At this point in my project I decided I would try to use Sci-Kit learn to test the speed performance in comparison to PyBrain
