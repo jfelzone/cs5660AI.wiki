@@ -34,5 +34,9 @@ I then used pytesseract to extract the number of likes from the screenshots that
 #####pytesseract like extraction:
 ![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/likeExtract.png "like extract")
 
+A video of the file _gatherInsta.py_ in action can be seen below: (this shows the gui manip in action)
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/hiEfYRPM93M/0.jpg)](http://www.youtube.com/watch?v=hiEfYRPM93M)
+
 
 The first neural network library that I used was a python Neural Network library called PyBrain. The usage for this library can be seen in the 
