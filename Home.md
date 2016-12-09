@@ -34,7 +34,7 @@ I then used pytesseract to extract the number of likes from the screenshots that
 #####pytesseract like extraction:
 ![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/likeExtract.png "like extract")
 
-A video of the file *gatherInsta.py* in action can be seen below: (this shows the gui manip in action, click image to follow link to YouTube)
+A video of the file **gatherInsta.py** in action can be seen below: (this shows the gui manip in action, click image to follow link to YouTube)
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/hiEfYRPM93M/0.jpg)](http://www.youtube.com/watch?v=hiEfYRPM93M)
 
