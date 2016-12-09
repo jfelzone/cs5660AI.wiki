@@ -51,7 +51,10 @@ Using matplot lib I was able to generate several scatter plot graphs as well as 
 
 ![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/plotOverTimeNeg.png "negative regression")
 
-
+We can observe from this image that typically as an account gains traction the increase in likes over time generally increases. As the x axis increases on the graph we are seeing a further and further look back in time for the given Instagram account.
+About 70% of the accounts that I pulled data for had the following format with a negative slope on the regression line.
+However there were a few with the following format as well:
+![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/plotOverTimePos.png "positive regression")
 ### The Meat of It: Algorithm Time:
 
 The first neural network library that I used was a python Neural Network library called PyBrain. The usage for this library can be seen in the following file **neuralNetwork.py**
