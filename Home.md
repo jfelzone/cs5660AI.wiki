@@ -23,8 +23,16 @@ import pyautogui
 import pytesseract
 from PIL import Image
 ```
+
+### Gathering the Data:
 Before using the three libraries above I actually attempted to use the Instagram API, but quickly read and discovered that the number of API calls I could make an hour simply wasn't going to be enough for the amount of data that I wished to collect. Thus my reasoning for using the above libraries.
 
 Pyautogui is a python library that allows for the manipulation and usage of the gui features of your computer (such as your mouse and keyboard). I used this library (along with PIL imaging library) to manipulate the browser on my computer screen to scroll through instagram accounts, and take screenshots of each picture within the account. This was how I gathered my images.
+
+I then used pytesseract to extract the number of likes from the screenshots that I took. The library is a wrapper to Google's OCR and allows for text extraction from images. With enlarged and zoomed screenshots I gained very high accuracy in being able to extract likes from an image. Essentially I was detecting the below piece highlighted in red:
+
+#####pytesseract like extraction:
+![alt text](https://github.com/jfelzone/cs5660_AI/blob/master/images/likeExtract.png "like extract")
+
 
 The first neural network library that I used was a python Neural Network library called PyBrain. The usage for this library can be seen in the 
