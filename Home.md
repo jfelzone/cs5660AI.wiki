@@ -160,5 +160,5 @@ print "Training the classifier"
 
 After running both the Neural Network and Random Forests I got the following improved results:
 
-## Neural Network Margin of Error: 20%
-## Random Forest Margin of Error 22%
+#### Neural Network Margin of Error: 20%
+#### Random Forest Margin of Error 22%
