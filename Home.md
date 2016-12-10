@@ -156,7 +156,7 @@ print "Training the classifier"
 		#clf = MLPClassifier(activation='logistic', solver='lbfgs', alpha=0.001, hidden_layer_sizes=(35, 20), random_state=1, max_iter=1000)
 		clf = RandomForestClassifier(n_estimators=500)
 		clf.fit(X, y)
-```python
+```
 
 After running both the Neural Network and Random Forests I got the following improved results:
 
